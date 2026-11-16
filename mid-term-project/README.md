@@ -5,16 +5,25 @@ Dataset - cars.csv
 Objective - to predict the used cars price in India.
 
 Data Dictionary
-●Id: Unique ID assigned to a specific car.
-●year: Manufacture year of the car.
-●brand: Brand of the car.
-●full_model_name: Model name includes other details such as engine capacity, transmission,etc., basically a detailed model name.
-●model_name: Just the model name of the car.
+●Id: Unique ID assigned to a specific car
+
+●year: Manufacture year of the car
+
+●brand: Brand of the car
+
+●full_model_name: Model name includes other details such as engine capacity, transmission,etc., basically a detailed model name
+
+●model_name: Just the model name of the car
+
 ●price: Sell price of the 2nd ownership car. (Note - prices are in INR - Indian Rupee)
-●distance_travelled(km): Distance traveled by car.
-●fuel_type : Fuel engine type .
-●city: City where the car is registered.
-●car_age: Age of the car.
+
+●distance_travelled(km): Distance traveled by car
+
+●fuel_type : Fuel engine type
+
+●city: City where the car is registered
+
+●car_age: Age of the car
 
 we will do extensive EDA to obtain most important features, derive new features and train and tune couple of different ML models and select best model
 to finally train the model and use test data to predict the test data.
