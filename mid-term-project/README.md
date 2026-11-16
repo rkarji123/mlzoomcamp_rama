@@ -55,9 +55,9 @@ docker run -d -p 9696:9696 --name car-price-service rkarji/car-price-prediction:
 
 step 3
 ------
-run the test script directly from docker container
+Download the test script and run the test script.
 
-docker exec -it car-price-service python car_price_predict_test.py
+python car_price_predict_test.py
 
 step 4
 ------
