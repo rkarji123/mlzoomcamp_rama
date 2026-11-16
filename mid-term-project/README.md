@@ -57,6 +57,8 @@ step 3
 ------
 Download the test script and run the test script.
 
+file path - https://github.com/rkarji123/mlzoomcamp_rama/blob/main/mid-term-project/car_price_predict_test.py
+
 python car_price_predict_test.py
 
 step 4
