@@ -10,7 +10,7 @@ Data Dictionary
 ●brand: Brand of the car.
 ●full_model_name: Model name includes other details such as engine capacity, transmission,etc., basically a detailed model name.
 ●model_name: Just the model name of the car.
-●price: Sell price of the 2nd ownership car.
+●price: Sell price of the 2nd ownership car. (Note - prices are in INR - Indian Rupee)
 ●distance_travelled(km): Distance traveled by car.
 ●fuel_type : Fuel engine type .
 ●city: City where the car is registered.
