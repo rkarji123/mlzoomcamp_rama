@@ -1,0 +1,25 @@
+[project]
+name = "module10-kubernetes"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rama", email = "62391229+rkarji123@users.noreply.github.com" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "grpcio==1.42.0",
+    "ipykernel>=6.31.0",
+    "keras-image-helper>=0.0.1",
+    "numpy<2",
+    "protobuf==3.20.3",
+    "tensorflow==2.7.0",
+    "tensorflow-serving-api==2.7.0",
+]
+
+[project.scripts]
+module10-kubernetes = "module10_kubernetes:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
