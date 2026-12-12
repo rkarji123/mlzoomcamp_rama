@@ -216,3 +216,4 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+module10-kubernetes/clothing-model/variables/variables.data-*
